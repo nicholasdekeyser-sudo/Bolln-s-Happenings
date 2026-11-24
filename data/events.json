@@ -1,45 +1,6 @@
 {
-  "updated": "2026-11-23T16:46:41+01:00",
+  "updated": "2026-11-24T16:38:17+01:00",
   "events": [
-    {
-      "title": "Amaryllisutställning 2026 – En bal på slottet",
-      "start": "2026-11-23T10:00",
-      "date": "2026-11-23",
-      "time": "10:00",
-      "end": "2026-11-23T18:00",
-      "location": "",
-      "category": "Kultur",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa954c.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Bollnäspennan: Maria Strömbäck Svärd",
-      "start": "2026-11-23T17:30",
-      "date": "2026-11-23",
-      "time": "17:30",
-      "end": "2026-11-23T19:00",
-      "location": "",
-      "category": "Övrigt",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-11-bollnaspennan-maria-stromback-svard",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Bingo i Kulturhuset",
-      "start": "2026-11-23T18:00",
-      "date": "2026-11-23",
-      "time": "18:00",
-      "end": "2026-11-23T21:00",
-      "location": "Kulturhuset Bollnäs",
-      "category": "Övrigt",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-09-28-bingo-i-kulturhuset",
-      "source": "https://bollnas.se/evenemang"
-    },
     {
       "title": "Seniorernas Pubkväll",
       "start": "2026-11-24T17:00",
@@ -272,7 +233,20 @@
       "free": false,
       "family": false,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-23-vi-bygger-en-bokjulgran",
-      "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Discobad i Arbrå Simhall",
+      "start": "2026-11-27T16:00",
+      "date": "2026-11-27",
+      "time": "16:00",
+      "end": "2026-11-27T20:00",
+      "location": "",
+      "category": "Övrigt",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/discobadiarbrasimhall.5.1b5efe01a0adbd09ce645ea.html",
+      "source": "https://bollnas.se/evenemang"
     },
     {
       "title": "Hockey: Bollnäs IS – Malungs IF",
@@ -308,6 +282,32 @@
       "category": "Bandy",
       "url": "https://www.bollnasbandy.se/herrmatcher",
       "source": "https://www.bollnasbandy.se/herrmatcher"
+    },
+    {
+      "title": "Dino Deluxe på Bollnäs konsthall",
+      "start": "2026-11-28T11:00",
+      "date": "2026-11-28",
+      "time": "11:00",
+      "end": "2026-11-28T14:00",
+      "location": "Bollnäs konsthall",
+      "category": "Kultur",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/dinodeluxepabollnaskonsthall.5.dbbdae71a1ce2dff4c8e453.html",
+      "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
+    },
+    {
+      "title": "Familjelördag - Slöjdkul",
+      "start": "2026-11-28T12:00",
+      "date": "2026-11-28",
+      "time": "12:00",
+      "end": "2026-11-28T13:30",
+      "location": "",
+      "category": "Övrigt",
+      "free": false,
+      "family": true,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-09-16-familjelordag---slojdkul",
+      "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
     },
     {
       "title": "Bandy: Bollnäs GIF – Broberg/Söderhamn",
