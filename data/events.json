@@ -1,45 +1,6 @@
 {
-  "updated": "2026-11-24T16:38:17+01:00",
+  "updated": "2026-11-25T16:22:56+01:00",
   "events": [
-    {
-      "title": "Seniorernas Pubkväll",
-      "start": "2026-11-24T17:00",
-      "date": "2026-11-24",
-      "time": "17:00",
-      "end": "2026-11-24T22:00",
-      "location": "",
-      "category": "Övrigt",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-23-seniorernas-pubkvall",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Inspirationsföreläsning med Jonas Hagström - 24 november",
-      "start": "2026-11-24T18:00",
-      "date": "2026-11-24",
-      "time": "18:00",
-      "end": "2026-11-24T20:00",
-      "location": "",
-      "category": "Övrigt",
-      "free": true,
-      "family": false,
-      "url": "https://bollnas.se/arkiv/nyheter/foretagsevenemang/2026-05-13-inspirationsforelasning-med-jonas-hagstrom---24-november",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Bollnäs genom tiderna",
-      "start": "2026-11-24T18:30",
-      "date": "2026-11-24",
-      "time": "18:30",
-      "end": "2026-11-24T21:00",
-      "location": "",
-      "category": "Övrigt",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-04-bollnas-genom-tiderna",
-      "source": "https://bollnas.se/evenemang"
-    },
     {
       "title": "Jul i Hå",
       "start": "2026-11-25T11:00",
@@ -249,6 +210,32 @@
       "source": "https://bollnas.se/evenemang"
     },
     {
+      "title": "Forsbrokyrkans julmarknad",
+      "start": "2026-11-27T17:00",
+      "date": "2026-11-27",
+      "time": "17:00",
+      "end": "2026-11-27T18:00",
+      "location": "",
+      "category": "Marknad",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-19-forsbrokyrkans-julmarknad",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Bollnäs IS - Malungs IF",
+      "start": "2026-11-27T19:00",
+      "date": "2026-11-27",
+      "time": "19:00",
+      "end": "2026-11-27T21:00",
+      "location": "",
+      "category": "Övrigt",
+      "free": true,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/bollnasismalungsif.5.64e05b8e1a068807f8e7593c.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
       "title": "Hockey: Bollnäs IS – Malungs IF",
       "start": "2026-11-27T19:00",
       "date": "2026-11-27",
@@ -270,7 +257,7 @@
       "free": false,
       "family": false,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-04-01-stad-i-ljus---ett-musikaliskt-mote-med-py-backman",
-      "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
+      "source": "https://bollnas.se/evenemang"
     },
     {
       "title": "Bandy: Bollnäs GIF – IK Sirius",
