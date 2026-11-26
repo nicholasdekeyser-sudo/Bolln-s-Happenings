@@ -1,58 +1,6 @@
 {
-  "updated": "2026-11-25T16:22:56+01:00",
+  "updated": "2026-11-26T15:50:50+01:00",
   "events": [
-    {
-      "title": "Jul i Hå",
-      "start": "2026-11-25T11:00",
-      "date": "2026-11-25",
-      "time": "11:00",
-      "end": "2026-11-25T19:00",
-      "location": "",
-      "category": "Övrigt",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/juliha.5.73e3f2281a1a183b661371.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Arne Goes to Space",
-      "start": "2026-11-25T15:00",
-      "date": "2026-11-25",
-      "time": "15:00",
-      "end": "2026-11-25T16:42",
-      "location": "",
-      "category": "Bio",
-      "free": false,
-      "family": true,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-11-arne-goes-to-space",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Arne Goes to Space",
-      "start": "2026-11-25T18:00",
-      "date": "2026-11-25",
-      "time": "18:00",
-      "end": "2026-11-25T19:42",
-      "location": "",
-      "category": "Bio",
-      "free": false,
-      "family": true,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/arnegoestospace.5.7fe6ac921a1a19543f9a1f3a.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Allmänhetens åkning Sävstaås IP",
-      "start": "2026-11-26T11:00",
-      "date": "2026-11-26",
-      "time": "11:00",
-      "end": "2026-11-26T14:00",
-      "location": "Sävstaås IP",
-      "category": "Sport",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/allmanhetensakningsavstaasip.5.2de5b8831a1587eab711e288.html",
-      "source": "https://bollnas.se/evenemang"
-    },
     {
       "title": "Jul i Hå",
       "start": "2026-11-26T11:00",
@@ -67,19 +15,6 @@
       "source": "https://bollnas.se/evenemang"
     },
     {
-      "title": "Bollnästravet: Breddlopp",
-      "start": "2026-11-26T12:20",
-      "date": "2026-11-26",
-      "time": "12:20",
-      "end": "2026-11-26T15:00",
-      "location": "Bollnästravet",
-      "category": "Trav",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-01-20-bollnastravet-breddlopp",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
       "title": "Dino Deluxe på Bollnäs konsthall",
       "start": "2026-11-26T13:00",
       "date": "2026-11-26",
@@ -90,19 +25,6 @@
       "free": false,
       "family": false,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-18-dino-deluxe-pa-bollnas-konsthall",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Träffpunkt Kulturkvarteret",
-      "start": "2026-11-26T13:00",
-      "date": "2026-11-26",
-      "time": "13:00",
-      "end": "2026-11-26T14:30",
-      "location": "Kulturkvarteret",
-      "category": "Övrigt",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-09-04-traffpunkt-kulturkvarteret",
       "source": "https://bollnas.se/evenemang"
     },
     {
@@ -271,6 +193,45 @@
       "source": "https://www.bollnasbandy.se/herrmatcher"
     },
     {
+      "title": "Bandykul i SBB- Arena",
+      "start": "2026-11-28T09:30",
+      "date": "2026-11-28",
+      "time": "09:30",
+      "end": "2026-11-28T10:30",
+      "location": "",
+      "category": "Bandy",
+      "free": false,
+      "family": true,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/bandykulisbbarena.5.dedd4261a115a113768cd81.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Amaryllisutställning 2026 – En bal på slottet",
+      "start": "2026-11-28T10:00",
+      "date": "2026-11-28",
+      "time": "10:00",
+      "end": "2026-11-28T16:00",
+      "location": "",
+      "category": "Kultur",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa9e39.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Julmarknad på Kämpens",
+      "start": "2026-11-28T10:00",
+      "date": "2026-11-28",
+      "time": "10:00",
+      "end": "2026-11-28T15:00",
+      "location": "",
+      "category": "Marknad",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-10-22-julmarknad-pa-kampens",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
       "title": "Dino Deluxe på Bollnäs konsthall",
       "start": "2026-11-28T11:00",
       "date": "2026-11-28",
@@ -284,6 +245,32 @@
       "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
     },
     {
+      "title": "Gratis guidning i väveriet",
+      "start": "2026-11-28T11:00",
+      "date": "2026-11-28",
+      "time": "11:00",
+      "end": "2026-11-28T11:30",
+      "location": "",
+      "category": "Övrigt",
+      "free": true,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/gratisguidningivaveriet.5.73e3f2281a1a183b66181e08.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Jul i Hå",
+      "start": "2026-11-28T11:00",
+      "date": "2026-11-28",
+      "time": "11:00",
+      "end": "2026-11-28T19:00",
+      "location": "",
+      "category": "Övrigt",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-03-jul-i-ha",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
       "title": "Familjelördag - Slöjdkul",
       "start": "2026-11-28T12:00",
       "date": "2026-11-28",
@@ -294,6 +281,19 @@
       "free": false,
       "family": true,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-09-16-familjelordag---slojdkul",
+      "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
+    },
+    {
+      "title": "Träffpunkt Kulturkvarteret: FINGER-modellen",
+      "start": "2026-12-03T13:00",
+      "date": "2026-12-03",
+      "time": "13:00",
+      "end": "2026-12-03T14:30",
+      "location": "Kulturkvarteret",
+      "category": "Övrigt",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-09-04-traffpunkt-kulturkvarteret-finger-modellen",
       "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
     },
     {
