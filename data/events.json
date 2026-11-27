@@ -1,97 +1,6 @@
 {
-  "updated": "2026-11-26T15:50:50+01:00",
+  "updated": "2026-11-27T15:49:02+01:00",
   "events": [
-    {
-      "title": "Jul i Hå",
-      "start": "2026-11-26T11:00",
-      "date": "2026-11-26",
-      "time": "11:00",
-      "end": "2026-11-26T19:00",
-      "location": "",
-      "category": "Övrigt",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/juliha.5.73e3f2281a1a183b66137d.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Dino Deluxe på Bollnäs konsthall",
-      "start": "2026-11-26T13:00",
-      "date": "2026-11-26",
-      "time": "13:00",
-      "end": "2026-11-26T16:00",
-      "location": "Bollnäs konsthall",
-      "category": "Kultur",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-18-dino-deluxe-pa-bollnas-konsthall",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Exklusivt boksläpp",
-      "start": "2026-11-26T17:30",
-      "date": "2026-11-26",
-      "time": "17:30",
-      "end": "2026-11-26T17:30",
-      "location": "",
-      "category": "Övrigt",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-12-exklusivt-bokslapp",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Bollnäs Filmklubb - EN SORGLIG OCH VACKER VÄRLD",
-      "start": "2026-11-26T19:00",
-      "date": "2026-11-26",
-      "time": "19:00",
-      "end": "2026-11-26T20:50",
-      "location": "",
-      "category": "Bio",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-10-12-bollnas-filmklubb---en-sorglig-och-vacker-varld",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Yttling Jazz",
-      "start": "2026-11-26T19:00",
-      "date": "2026-11-26",
-      "time": "19:00",
-      "end": "2026-11-26T21:30",
-      "location": "",
-      "category": "Musik",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-03-27-yttling-jazz",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Allmänhetens åkning SBB Arena (bandyhallen)",
-      "start": "2026-11-27T11:00",
-      "date": "2026-11-27",
-      "time": "11:00",
-      "end": "2026-11-27T14:30",
-      "location": "SBB Arena",
-      "category": "Sport",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/allmanhetensakningsbbarenabandyhallen.5.2de5b8831a1587eab711cf11.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Gratis guidning i väveriet",
-      "start": "2026-11-27T11:00",
-      "date": "2026-11-27",
-      "time": "11:00",
-      "end": "2026-11-27T11:30",
-      "location": "",
-      "category": "Övrigt",
-      "free": true,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-10-14-gratis-guidning-i-vaveriet",
-      "source": "https://bollnas.se/evenemang"
-    },
     {
       "title": "Jul i Hå",
       "start": "2026-11-27T11:00",
@@ -232,6 +141,19 @@
       "source": "https://bollnas.se/evenemang"
     },
     {
+      "title": "Allmänhetens åkning SBB Arena (bandyhallen)",
+      "start": "2026-11-28T11:00",
+      "date": "2026-11-28",
+      "time": "11:00",
+      "end": "2026-11-28T14:00",
+      "location": "SBB Arena",
+      "category": "Sport",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-25-allmanhetens-akning-sbb-arena-bandyhallen",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
       "title": "Dino Deluxe på Bollnäs konsthall",
       "start": "2026-11-28T11:00",
       "date": "2026-11-28",
@@ -241,8 +163,8 @@
       "category": "Kultur",
       "free": false,
       "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/dinodeluxepabollnaskonsthall.5.dbbdae71a1ce2dff4c8e453.html",
-      "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-18-dino-deluxe-pa-bollnas-konsthall",
+      "source": "https://bollnas.se/evenemang"
     },
     {
       "title": "Gratis guidning i väveriet",
@@ -281,6 +203,71 @@
       "free": false,
       "family": true,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-09-16-familjelordag---slojdkul",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Allmänhetens åkning Sävstaås IP",
+      "start": "2026-11-28T14:45",
+      "date": "2026-11-28",
+      "time": "14:45",
+      "end": "2026-11-28T16:00",
+      "location": "Sävstaås IP",
+      "category": "Sport",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-23-allmanhetens-akning-savstaas-ip",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Julkarameller",
+      "start": "2026-11-28T16:00",
+      "date": "2026-11-28",
+      "time": "16:00",
+      "end": "2026-11-28T17:20",
+      "location": "",
+      "category": "Musik",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-10-19-julkarameller",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Julkarameller",
+      "start": "2026-11-28T19:00",
+      "date": "2026-11-28",
+      "time": "19:00",
+      "end": "2026-11-28T20:20",
+      "location": "",
+      "category": "Musik",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/julkarameller.5.664df97b1a13049acff9d067.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Mange Makers på Barbros",
+      "start": "2026-11-28T22:00",
+      "date": "2026-11-28",
+      "time": "22:00",
+      "end": "2026-11-28T23:00",
+      "location": "",
+      "category": "Övrigt",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-10-16-mange-makers-pa-barbros",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Dino Deluxe på Bollnäs konsthall",
+      "start": "2026-12-03T13:00",
+      "date": "2026-12-03",
+      "time": "13:00",
+      "end": "2026-12-03T16:00",
+      "location": "Bollnäs konsthall",
+      "category": "Kultur",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/dinodeluxepabollnaskonsthall.5.f4ce0ed1a1ce40718e8e8f8.html",
       "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
     },
     {
@@ -294,6 +281,19 @@
       "free": false,
       "family": false,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-09-04-traffpunkt-kulturkvarteret-finger-modellen",
+      "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
+    },
+    {
+      "title": "Lunch och konsert – Kingen",
+      "start": "2026-12-04T12:00",
+      "date": "2026-12-04",
+      "time": "12:00",
+      "end": "2026-12-04T13:00",
+      "location": "",
+      "category": "Musik",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-09-29-lunch-och-konsert---kingen",
       "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
     },
     {
