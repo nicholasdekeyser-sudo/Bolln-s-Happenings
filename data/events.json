@@ -1,84 +1,6 @@
 {
-  "updated": "2026-11-29T15:00:09+01:00",
+  "updated": "2026-11-30T17:41:15+01:00",
   "events": [
-    {
-      "title": "Amaryllisutställning 2026 – En bal på slottet",
-      "start": "2026-11-29T11:00",
-      "date": "2026-11-29",
-      "time": "11:00",
-      "end": "2026-11-29T16:00",
-      "location": "",
-      "category": "Kultur",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa9d1f.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Jul i Hå",
-      "start": "2026-11-29T11:00",
-      "date": "2026-11-29",
-      "time": "11:00",
-      "end": "2026-11-29T17:00",
-      "location": "",
-      "category": "Övrigt",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-03-jul-i-ha",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Julmys hos oss - fira advent tillsammans",
-      "start": "2026-11-29T12:00",
-      "date": "2026-11-29",
-      "time": "12:00",
-      "end": "2026-11-29T18:00",
-      "location": "",
-      "category": "Musik",
-      "free": false,
-      "family": true,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/julmyshosossfiraadventtillsammans.5.32a80ba01a1ce4fb982944ac.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Julskyltning i city",
-      "start": "2026-11-29T12:00",
-      "date": "2026-11-29",
-      "time": "12:00",
-      "end": "2026-11-29T16:00",
-      "location": "",
-      "category": "Övrigt",
-      "free": false,
-      "family": true,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-17-julskyltning-i-city",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Julsångernas Allsång",
-      "start": "2026-11-29T16:00",
-      "date": "2026-11-29",
-      "time": "16:00",
-      "end": "2026-11-29T17:30",
-      "location": "",
-      "category": "Musik",
-      "free": true,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-24-julsangernas-allsang",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Wicker",
-      "start": "2026-11-29T19:00",
-      "date": "2026-11-29",
-      "time": "19:00",
-      "end": "2026-11-29T20:46",
-      "location": "",
-      "category": "Bio",
-      "free": false,
-      "family": true,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/wicker.5.32a80ba01a1ce4fb982a08d3.html",
-      "source": "https://bollnas.se/evenemang"
-    },
     {
       "title": "Amaryllisutställning 2026 – En bal på slottet",
       "start": "2026-11-30T10:00",
@@ -90,19 +12,6 @@
       "free": false,
       "family": false,
       "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa95a3.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Allmänhetens åkning Sävstaås IP",
-      "start": "2026-11-30T11:00",
-      "date": "2026-11-30",
-      "time": "11:00",
-      "end": "2026-11-30T14:00",
-      "location": "Sävstaås IP",
-      "category": "Sport",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/allmanhetensakningsavstaasip.5.2de5b8831a1587eab711e294.html",
       "source": "https://bollnas.se/evenemang"
     },
     {
@@ -273,6 +182,32 @@
       "source": "https://www.bollnasbandy.se/herrmatcher"
     },
     {
+      "title": "Bandykul i SBB- Arena",
+      "start": "2026-12-05T09:30",
+      "date": "2026-12-05",
+      "time": "09:30",
+      "end": "2026-12-05T10:30",
+      "location": "",
+      "category": "Bandy",
+      "free": false,
+      "family": true,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/bandykulisbbarena.5.dedd4261a115a113768cd8d.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Amaryllisutställning 2026 – En bal på slottet",
+      "start": "2026-12-05T10:00",
+      "date": "2026-12-05",
+      "time": "10:00",
+      "end": "2026-12-05T16:00",
+      "location": "",
+      "category": "Kultur",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa9e46.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
       "title": "Skriv på Wikipedia",
       "start": "2026-12-05T10:00",
       "date": "2026-12-05",
@@ -283,7 +218,7 @@
       "free": false,
       "family": false,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-08-27-skriv-pa-wikipedia",
-      "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
+      "source": "https://bollnas.se/evenemang"
     },
     {
       "title": "Dino Deluxe på Bollnäs konsthall",
@@ -296,7 +231,33 @@
       "free": false,
       "family": false,
       "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/dinodeluxepabollnaskonsthall.5.f4ce0ed1a1ce40718e8e9b2.html",
-      "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Julkul i Västerby",
+      "start": "2026-12-05T11:00",
+      "date": "2026-12-05",
+      "time": "11:00",
+      "end": "2026-12-05T15:00",
+      "location": "",
+      "category": "Övrigt",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/julkulivasterby.5.731c340e19f486c2f6f4bcac.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Julmarknad på Växbo Kvarn",
+      "start": "2026-12-05T11:00",
+      "date": "2026-12-05",
+      "time": "11:00",
+      "end": "2026-12-05T15:00",
+      "location": "",
+      "category": "Marknad",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-10-23-julmarknad-pa-vaxbo-kvarn",
+      "source": "https://bollnas.se/evenemang"
     },
     {
       "title": "Familjelördag - Julpyssel",
