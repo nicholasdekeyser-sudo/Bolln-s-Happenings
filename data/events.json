@@ -1,71 +1,6 @@
 {
-  "updated": "2026-11-30T17:41:15+01:00",
+  "updated": "2026-12-02T00:35:40+01:00",
   "events": [
-    {
-      "title": "Amaryllisutställning 2026 – En bal på slottet",
-      "start": "2026-11-30T10:00",
-      "date": "2026-11-30",
-      "time": "10:00",
-      "end": "2026-11-30T18:00",
-      "location": "",
-      "category": "Kultur",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa95a3.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Broderiverkstad – dags att plocka fram broderiet",
-      "start": "2026-11-30T17:30",
-      "date": "2026-11-30",
-      "time": "17:30",
-      "end": "2026-11-30T20:30",
-      "location": "",
-      "category": "Övrigt",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-10-broderiverkstad---dags-att-plocka-fram-broderiet",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Storseans med Christian Toivainen",
-      "start": "2026-11-30T18:30",
-      "date": "2026-11-30",
-      "time": "18:30",
-      "end": "2026-11-30T21:00",
-      "location": "",
-      "category": "Övrigt",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-10-15-storseans-med-christian-toivainen",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Allmänhetens åkning SBB Arena (bandyhallen)",
-      "start": "2026-12-01T11:00",
-      "date": "2026-12-01",
-      "time": "11:00",
-      "end": "2026-12-01T14:30",
-      "location": "SBB Arena",
-      "category": "Sport",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/allmanhetensakningsbbarenabandyhallen.5.2de5b8831a1587eab711cf1d.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Konsert med klassiska linjens stråkar",
-      "start": "2026-12-01T18:00",
-      "date": "2026-12-01",
-      "time": "18:00",
-      "end": "2026-12-01T19:30",
-      "location": "",
-      "category": "Musik",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-20-konsert-med-klassiska-linjens-strakar",
-      "source": "https://bollnas.se/evenemang"
-    },
     {
       "title": "Wicker",
       "start": "2026-12-02T15:00",
@@ -90,6 +25,19 @@
       "free": false,
       "family": true,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-20-wicker",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Konsert med Bollnäs folkhögskolas jazzsångare",
+      "start": "2026-12-02T18:30",
+      "date": "2026-12-02",
+      "time": "18:30",
+      "end": "2026-12-02T19:30",
+      "location": "",
+      "category": "Musik",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-01-konsert-med-bollnas-folkhogskolas-jazzsangare",
       "source": "https://bollnas.se/evenemang"
     },
     {
@@ -129,6 +77,19 @@
       "free": false,
       "family": false,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-09-04-traffpunkt-kulturkvarteret-finger-modellen",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "BOLK sjunger FOLK",
+      "start": "2026-12-03T19:00",
+      "date": "2026-12-03",
+      "time": "19:00",
+      "end": "2026-12-03T19:30",
+      "location": "",
+      "category": "Musik",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-01-bolk-sjunger-folk",
       "source": "https://bollnas.se/evenemang"
     },
     {
@@ -270,7 +231,20 @@
       "free": false,
       "family": true,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-09-08-familjelordag---julpyssel",
-      "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Ritmo Latino - julshow",
+      "start": "2026-12-05T14:00",
+      "date": "2026-12-05",
+      "time": "14:00",
+      "end": "2026-12-05T15:00",
+      "location": "",
+      "category": "Övrigt",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-19-ritmo-latino---julshow",
+      "source": "https://bollnas.se/evenemang"
     },
     {
       "title": "Hockey: Bollnäs IS – Hofors HC",
