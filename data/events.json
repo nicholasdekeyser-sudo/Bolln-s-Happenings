@@ -1,45 +1,6 @@
 {
-  "updated": "2026-12-02T00:35:40+01:00",
+  "updated": "2026-12-03T05:43:44+01:00",
   "events": [
-    {
-      "title": "Wicker",
-      "start": "2026-12-02T15:00",
-      "date": "2026-12-02",
-      "time": "15:00",
-      "end": "2026-12-02T16:46",
-      "location": "",
-      "category": "Bio",
-      "free": false,
-      "family": true,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/wicker.5.32a80ba01a1ce4fb982a08df.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Wicker",
-      "start": "2026-12-02T18:00",
-      "date": "2026-12-02",
-      "time": "18:00",
-      "end": "2026-12-02T19:46",
-      "location": "",
-      "category": "Bio",
-      "free": false,
-      "family": true,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-20-wicker",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Konsert med Bollnäs folkhögskolas jazzsångare",
-      "start": "2026-12-02T18:30",
-      "date": "2026-12-02",
-      "time": "18:30",
-      "end": "2026-12-02T19:30",
-      "location": "",
-      "category": "Musik",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-01-konsert-med-bollnas-folkhogskolas-jazzsangare",
-      "source": "https://bollnas.se/evenemang"
-    },
     {
       "title": "Allmänhetens åkning Sävstaås IP",
       "start": "2026-12-03T11:00",
@@ -244,6 +205,45 @@
       "free": false,
       "family": false,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-19-ritmo-latino---julshow",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Amaryllisutställning 2026 – En bal på slottet",
+      "start": "2026-12-06T11:00",
+      "date": "2026-12-06",
+      "time": "11:00",
+      "end": "2026-12-06T16:00",
+      "location": "",
+      "category": "Kultur",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa9ccb.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Carmens dansstudios julshow 11.00",
+      "start": "2026-12-06T11:00",
+      "date": "2026-12-06",
+      "time": "11:00",
+      "end": "2026-12-06T12:00",
+      "location": "",
+      "category": "Övrigt",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-20-carmens-dansstudios-julshow-11.00",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Julkul i Västerby",
+      "start": "2026-12-06T11:00",
+      "date": "2026-12-06",
+      "time": "11:00",
+      "end": "2026-12-06T15:00",
+      "location": "",
+      "category": "Övrigt",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-07-20-julkul-i-vasterby",
       "source": "https://bollnas.se/evenemang"
     },
     {
