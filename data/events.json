@@ -1,58 +1,6 @@
 {
-  "updated": "2026-12-06T15:14:33+01:00",
+  "updated": "2026-12-07T17:45:39+01:00",
   "events": [
-    {
-      "title": "Amaryllisutställning 2026 – En bal på slottet",
-      "start": "2026-12-06T11:00",
-      "date": "2026-12-06",
-      "time": "11:00",
-      "end": "2026-12-06T16:00",
-      "location": "",
-      "category": "Kultur",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa9ccb.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Bollnäs - Uppsala",
-      "start": "2026-12-06T16:00",
-      "date": "2026-12-06",
-      "time": "16:00",
-      "end": "2026-12-06T18:00",
-      "location": "",
-      "category": "Övrigt",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-17-bollnas---uppsala",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Berättarkväll & julklappsutdelning",
-      "start": "2026-12-06T19:00",
-      "date": "2026-12-06",
-      "time": "19:00",
-      "end": "2026-12-06T20:45",
-      "location": "",
-      "category": "Övrigt",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-03-berattarkvall--julklappsutdelning",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Jönssonligan & Wall Enberg",
-      "start": "2026-12-06T19:00",
-      "date": "2026-12-06",
-      "time": "19:00",
-      "end": "2026-12-06T20:32",
-      "location": "",
-      "category": "Bio",
-      "free": false,
-      "family": true,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/jonssonliganwallenberg.5.29f51cd61a1ce60e315b33c7.html",
-      "source": "https://bollnas.se/evenemang"
-    },
     {
       "title": "Amaryllisutställning 2026 – En bal på slottet",
       "start": "2026-12-07T10:00",
@@ -67,19 +15,6 @@
       "source": "https://bollnas.se/evenemang"
     },
     {
-      "title": "Allmänhetens åkning Sävstaås IP",
-      "start": "2026-12-07T11:00",
-      "date": "2026-12-07",
-      "time": "11:00",
-      "end": "2026-12-07T14:00",
-      "location": "Sävstaås IP",
-      "category": "Sport",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/allmanhetensakningsavstaasip.5.2de5b8831a1587eab711e2c0.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
       "title": "Bollnästravet: Kvällstrav",
       "start": "2026-12-07T12:00",
       "date": "2026-12-07",
@@ -90,19 +25,6 @@
       "free": false,
       "family": false,
       "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/bollnastravetkvallstrav.5.45b391719bb98c9f25b6e36.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Fråga energi- och klimatrådgivaren",
-      "start": "2026-12-07T15:00",
-      "date": "2026-12-07",
-      "time": "15:00",
-      "end": "2026-12-07T17:00",
-      "location": "",
-      "category": "Övrigt",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-08-27-fraga-energi--och-klimatradgivaren",
       "source": "https://bollnas.se/evenemang"
     },
     {
@@ -262,6 +184,45 @@
       "source": "https://bollnas.se/evenemang"
     },
     {
+      "title": "Julen varar än till polska",
+      "start": "2026-12-10T19:00",
+      "date": "2026-12-10",
+      "time": "19:00",
+      "end": "2026-12-10T20:30",
+      "location": "",
+      "category": "Musik",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-01-julen-varar-an-till-polska",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Allmänhetens åkning SBB Arena (bandyhallen)",
+      "start": "2026-12-11T11:00",
+      "date": "2026-12-11",
+      "time": "11:00",
+      "end": "2026-12-11T14:30",
+      "location": "SBB Arena",
+      "category": "Sport",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/allmanhetensakningsbbarenabandyhallen.5.2de5b8831a1587eab711cf41.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Bollnäs IS - Hofors HC",
+      "start": "2026-12-11T19:00",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "end": "2026-12-11T21:00",
+      "location": "",
+      "category": "Övrigt",
+      "free": true,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-09-07-bollnas-is---hofors-hc",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
       "title": "Hockey: Bollnäs IS – Hofors HC",
       "start": "2026-12-11T19:00",
       "date": "2026-12-11",
@@ -271,6 +232,19 @@
       "category": "Hockey",
       "url": "https://www.bollnashockey.se/bollnasis-a-lag/matcher",
       "source": "https://www.bollnashockey.se/bollnasis-a-lag/matcher"
+    },
+    {
+      "title": "Jönssonligan & Wall Enberg",
+      "start": "2026-12-11T19:00",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "end": "2026-12-11T20:32",
+      "location": "",
+      "category": "Bio",
+      "free": false,
+      "family": true,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/jonssonliganwallenberg.5.29f51cd61a1ce60e315b33d3.html",
+      "source": "https://bollnas.se/evenemang"
     },
     {
       "title": "Heavy Metal Christmas",
@@ -283,6 +257,32 @@
       "free": false,
       "family": false,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-10-30-heavy-metal-christmas",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Bandykul i SBB- Arena",
+      "start": "2026-12-12T09:30",
+      "date": "2026-12-12",
+      "time": "09:30",
+      "end": "2026-12-12T10:30",
+      "location": "",
+      "category": "Bandy",
+      "free": false,
+      "family": true,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/bandykulisbbarena.5.dedd4261a115a113768cd99.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Dino Deluxe på Bollnäs konsthall",
+      "start": "2026-12-12T11:00",
+      "date": "2026-12-12",
+      "time": "11:00",
+      "end": "2026-12-12T14:00",
+      "location": "Bollnäs konsthall",
+      "category": "Kultur",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/dinodeluxepabollnaskonsthall.5.dbbdae71a1ce2dff4c8e7c8.html",
       "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
     }
   ]
