@@ -1,58 +1,6 @@
 {
-  "updated": "2026-12-07T17:45:39+01:00",
+  "updated": "2026-12-08T17:24:01+01:00",
   "events": [
-    {
-      "title": "Amaryllisutställning 2026 – En bal på slottet",
-      "start": "2026-12-07T10:00",
-      "date": "2026-12-07",
-      "time": "10:00",
-      "end": "2026-12-07T18:00",
-      "location": "",
-      "category": "Kultur",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa95b0.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Bollnästravet: Kvällstrav",
-      "start": "2026-12-07T12:00",
-      "date": "2026-12-07",
-      "time": "12:00",
-      "end": "2026-12-07T21:00",
-      "location": "Bollnästravet",
-      "category": "Trav",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/bollnastravetkvallstrav.5.45b391719bb98c9f25b6e36.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Adventskonsert med Kulturskolans blåsorkestrar",
-      "start": "2026-12-07T18:30",
-      "date": "2026-12-07",
-      "time": "18:30",
-      "end": "2026-12-07T18:30",
-      "location": "",
-      "category": "Musik",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-19-adventskonsert-med-kulturskolans-blasorkestrar",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Allmänhetens åkning SBB Arena (bandyhallen)",
-      "start": "2026-12-08T11:00",
-      "date": "2026-12-08",
-      "time": "11:00",
-      "end": "2026-12-08T14:30",
-      "location": "SBB Arena",
-      "category": "Sport",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/allmanhetensakningsbbarenabandyhallen.5.2de5b8831a1587eab711cf35.html",
-      "source": "https://bollnas.se/evenemang"
-    },
     {
       "title": "Säg inte att det inte går",
       "start": "2026-12-09T15:00",
@@ -273,6 +221,32 @@
       "source": "https://bollnas.se/evenemang"
     },
     {
+      "title": "Amaryllisutställning 2026 – En bal på slottet",
+      "start": "2026-12-12T10:00",
+      "date": "2026-12-12",
+      "time": "10:00",
+      "end": "2026-12-12T16:00",
+      "location": "",
+      "category": "Kultur",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa9e9a.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Vallsta Julmarknad",
+      "start": "2026-12-12T10:00",
+      "date": "2026-12-12",
+      "time": "10:00",
+      "end": "2026-12-12T15:00",
+      "location": "",
+      "category": "Marknad",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-11-vallsta-julmarknad",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
       "title": "Dino Deluxe på Bollnäs konsthall",
       "start": "2026-12-12T11:00",
       "date": "2026-12-12",
@@ -283,6 +257,19 @@
       "free": false,
       "family": false,
       "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/dinodeluxepabollnaskonsthall.5.dbbdae71a1ce2dff4c8e7c8.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Christoffer Nyqvist - \"Lejonet från Norden\"",
+      "start": "2026-12-12T20:00",
+      "date": "2026-12-12",
+      "time": "20:00",
+      "end": "2026-12-12T21:15",
+      "location": "",
+      "category": "Övrigt",
+      "free": false,
+      "family": true,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-04-22-christoffer-nyqvist---lejonet-fran-norden",
       "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
     }
   ]
