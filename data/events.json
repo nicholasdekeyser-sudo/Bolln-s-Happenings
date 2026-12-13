@@ -1,97 +1,6 @@
 {
-  "updated": "2026-12-12T21:30:46+01:00",
+  "updated": "2026-12-13T20:46:40+01:00",
   "events": [
-    {
-      "title": "Amaryllisutställning 2026 – En bal på slottet",
-      "start": "2026-12-13T11:00",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "end": "2026-12-13T16:00",
-      "location": "",
-      "category": "Kultur",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa9cbe.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Julshow på is",
-      "start": "2026-12-13T11:00",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "end": "2026-12-13T13:15",
-      "location": "",
-      "category": "Övrigt",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-26-julshow-pa-is",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Julmys hos oss - fira advent tillsammans",
-      "start": "2026-12-13T12:00",
-      "date": "2026-12-13",
-      "time": "12:00",
-      "end": "2026-12-13T15:00",
-      "location": "",
-      "category": "Musik",
-      "free": false,
-      "family": true,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-23-julmys-hos-oss---fira-advent-tillsammans",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Jönssonligan & Wall Enberg",
-      "start": "2026-12-13T15:00",
-      "date": "2026-12-13",
-      "time": "15:00",
-      "end": "2026-12-13T16:32",
-      "location": "",
-      "category": "Bio",
-      "free": false,
-      "family": true,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/jonssonliganwallenberg.5.29f51cd61a1ce60e315b33df.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Lucia i Bollnäs kyrka",
-      "start": "2026-12-13T16:00",
-      "date": "2026-12-13",
-      "time": "16:00",
-      "end": "2026-12-13T17:00",
-      "location": "",
-      "category": "Musik",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/luciaibollnaskyrka.5.e3402d31a217e4e5573890a.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Lucia i Bollnäs kyrka",
-      "start": "2026-12-13T18:00",
-      "date": "2026-12-13",
-      "time": "18:00",
-      "end": "2026-12-13T19:00",
-      "location": "",
-      "category": "Musik",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-30-lucia-i-bollnas-kyrka",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Säg inte att det inte går",
-      "start": "2026-12-13T18:00",
-      "date": "2026-12-13",
-      "time": "18:00",
-      "end": "2026-12-13T19:30",
-      "location": "",
-      "category": "Bio",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-20-sag-inte-att-det-inte-gar",
-      "source": "https://bollnas.se/evenemang"
-    },
     {
       "title": "VINTERSONG - Hazelius Hedin & Sigrid Moldestad",
       "start": "2026-12-13T19:00",
@@ -219,7 +128,7 @@
       "category": "Kultur",
       "free": false,
       "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/dinodeluxepabollnaskonsthall.5.29f51cd61a1ce60e315882eb.html",
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-18-dino-deluxe-pa-bollnas-konsthall",
       "source": "https://bollnas.se/evenemang"
     },
     {
@@ -262,6 +171,32 @@
       "source": "https://bollnas.se/evenemang"
     },
     {
+      "title": "Discobad i Arbrå Simhall",
+      "start": "2026-12-18T16:00",
+      "date": "2026-12-18",
+      "time": "16:00",
+      "end": "2026-12-18T20:00",
+      "location": "",
+      "category": "Övrigt",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/discobadiarbrasimhall.5.1b5efe01a0adbd09ce645f6.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Dune: Part Three",
+      "start": "2026-12-18T19:00",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "end": "2026-12-18T21:30",
+      "location": "",
+      "category": "Bio",
+      "free": false,
+      "family": true,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-11-dune-part-three",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
       "title": "Elvis i Juletid – med Henrik Åberg",
       "start": "2026-12-18T19:30",
       "date": "2026-12-18",
@@ -272,7 +207,46 @@
       "free": false,
       "family": false,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-09-04-elvis-i-juletid---med-henrik-aberg",
-      "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Bandykul i SBB- Arena",
+      "start": "2026-12-19T09:30",
+      "date": "2026-12-19",
+      "time": "09:30",
+      "end": "2026-12-19T10:30",
+      "location": "",
+      "category": "Bandy",
+      "free": false,
+      "family": true,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/bandykulisbbarena.5.dedd4261a115a113768cda5.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Amaryllisutställning 2026 – En bal på slottet",
+      "start": "2026-12-19T10:00",
+      "date": "2026-12-19",
+      "time": "10:00",
+      "end": "2026-12-19T16:00",
+      "location": "",
+      "category": "Kultur",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-10-29-amaryllisutstallning-2026---en-bal-pa-slottet",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Julfotojakt med FotoBingo",
+      "start": "2026-12-19T10:00",
+      "date": "2026-12-19",
+      "time": "10:00",
+      "end": "2026-12-19T20:00",
+      "location": "",
+      "category": "Övrigt",
+      "free": true,
+      "family": true,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-07-julfotojakt-med-fotobingo",
+      "source": "https://bollnas.se/evenemang"
     },
     {
       "title": "Dino Deluxe på Bollnäs konsthall",
@@ -285,7 +259,7 @@
       "free": false,
       "family": false,
       "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/dinodeluxepabollnaskonsthall.5.29f51cd61a1ce60e315884a1.html",
-      "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
+      "source": "https://bollnas.se/evenemang"
     }
   ]
 }
