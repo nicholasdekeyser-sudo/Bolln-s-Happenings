@@ -1,19 +1,6 @@
 {
-  "updated": "2026-12-13T20:46:40+01:00",
+  "updated": "2026-12-14T23:06:55+01:00",
   "events": [
-    {
-      "title": "VINTERSONG - Hazelius Hedin & Sigrid Moldestad",
-      "start": "2026-12-13T19:00",
-      "date": "2026-12-13",
-      "time": "19:00",
-      "end": "2026-12-13T21:00",
-      "location": "",
-      "category": "Musik",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-10-13-vintersong---hazelius-hedin--sigrid-moldestad",
-      "source": "https://bollnas.se/evenemang"
-    },
     {
       "title": "Amaryllisutställning 2026 – En bal på slottet",
       "start": "2026-12-14T10:00",
@@ -25,45 +12,6 @@
       "free": false,
       "family": false,
       "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa9604.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Allmänhetens åkning Sävstaås IP",
-      "start": "2026-12-14T11:00",
-      "date": "2026-12-14",
-      "time": "11:00",
-      "end": "2026-12-14T14:00",
-      "location": "Sävstaås IP",
-      "category": "Sport",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/allmanhetensakningsavstaasip.5.2de5b8831a1587eab711e2d8.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Julmusik i Kulturhusets foajé",
-      "start": "2026-12-14T14:00",
-      "date": "2026-12-14",
-      "time": "14:00",
-      "end": "2026-12-14T14:30",
-      "location": "Kulturhuset Bollnäs",
-      "category": "Musik",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/julmusikikulturhusetsfoaje.5.5b35d44c1a23a531d973cff5.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Bollnästravet: Kvällstrav",
-      "start": "2026-12-14T18:20",
-      "date": "2026-12-14",
-      "time": "18:20",
-      "end": "2026-12-14T21:00",
-      "location": "Bollnästravet",
-      "category": "Trav",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-01-20-bollnastravet-kvallstrav",
       "source": "https://bollnas.se/evenemang"
     },
     {
@@ -259,6 +207,58 @@
       "free": false,
       "family": false,
       "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/dinodeluxepabollnaskonsthall.5.29f51cd61a1ce60e315884a1.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Innebandy div.2 damer",
+      "start": "2026-12-19T13:00",
+      "date": "2026-12-19",
+      "time": "13:00",
+      "end": "2026-12-19T15:00",
+      "location": "",
+      "category": "Bandy",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-10-14-innebandy-div.2-damer",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "GE-klavens julkonsert 2026. Kl 15.00",
+      "start": "2026-12-19T15:00",
+      "date": "2026-12-19",
+      "time": "15:00",
+      "end": "2026-12-19T16:30",
+      "location": "",
+      "category": "Musik",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-05-ge-klavens-julkonsert-2026.-kl-15.00",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "GE-klavens julkonsert 2026. Kl 18.00",
+      "start": "2026-12-19T18:00",
+      "date": "2026-12-19",
+      "time": "18:00",
+      "end": "2026-12-19T19:30",
+      "location": "",
+      "category": "Musik",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-05-ge-klavens-julkonsert-2026.-kl-18.00",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Julbaluns - julkonsert och quiz",
+      "start": "2026-12-19T18:00",
+      "date": "2026-12-19",
+      "time": "18:00",
+      "end": "2026-12-19T21:30",
+      "location": "",
+      "category": "Musik",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-08-julbaluns---julkonsert-och-quiz",
       "source": "https://bollnas.se/evenemang"
     }
   ]
