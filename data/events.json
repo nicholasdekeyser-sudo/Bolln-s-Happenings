@@ -1,45 +1,6 @@
 {
-  "updated": "2026-12-14T23:06:55+01:00",
+  "updated": "2026-12-16T16:51:53+01:00",
   "events": [
-    {
-      "title": "Amaryllisutställning 2026 – En bal på slottet",
-      "start": "2026-12-14T10:00",
-      "date": "2026-12-14",
-      "time": "10:00",
-      "end": "2026-12-14T18:00",
-      "location": "",
-      "category": "Kultur",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa9604.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Allmänhetens åkning SBB Arena (bandyhallen)",
-      "start": "2026-12-15T11:00",
-      "date": "2026-12-15",
-      "time": "11:00",
-      "end": "2026-12-15T14:30",
-      "location": "SBB Arena",
-      "category": "Sport",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/allmanhetensakningsbbarenabandyhallen.5.2de5b8831a1587eab711cf4d.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Julmusik i Kulturhusets foajé",
-      "start": "2026-12-16T14:30",
-      "date": "2026-12-16",
-      "time": "14:30",
-      "end": "2026-12-16T15:10",
-      "location": "Kulturhuset Bollnäs",
-      "category": "Musik",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-07-julmusik-i-kulturhusets-foaje",
-      "source": "https://bollnas.se/evenemang"
-    },
     {
       "title": "Avengers: Doomsday",
       "start": "2026-12-16T18:00",
@@ -210,6 +171,19 @@
       "source": "https://bollnas.se/evenemang"
     },
     {
+      "title": "Allmänhetens åkning Sävstaås IP",
+      "start": "2026-12-19T13:00",
+      "date": "2026-12-19",
+      "time": "13:00",
+      "end": "2026-12-19T15:00",
+      "location": "Sävstaås IP",
+      "category": "Sport",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/allmanhetensakningsavstaasip.5.1bfbe0351a24fb8136872d5e.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
       "title": "Innebandy div.2 damer",
       "start": "2026-12-19T13:00",
       "date": "2026-12-19",
@@ -260,6 +234,32 @@
       "family": false,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-08-julbaluns---julkonsert-och-quiz",
       "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Amaryllisutställning 2026 – En bal på slottet",
+      "start": "2026-12-20T11:00",
+      "date": "2026-12-20",
+      "time": "11:00",
+      "end": "2026-12-20T16:00",
+      "location": "",
+      "category": "Kultur",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa9cb1.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Barnens Julvärld med Nassim Al Fakir",
+      "start": "2026-12-28T14:00",
+      "date": "2026-12-28",
+      "time": "14:00",
+      "end": "2026-12-28T14:45",
+      "location": "",
+      "category": "Familj",
+      "free": false,
+      "family": true,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-08-25-barnens-julvarld-med-nassim-al-fakir",
+      "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
     }
   ]
 }
