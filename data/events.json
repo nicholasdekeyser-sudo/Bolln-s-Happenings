@@ -1,19 +1,6 @@
 {
-  "updated": "2026-12-16T16:51:53+01:00",
+  "updated": "2026-12-17T12:30:23+01:00",
   "events": [
-    {
-      "title": "Avengers: Doomsday",
-      "start": "2026-12-16T18:00",
-      "date": "2026-12-16",
-      "time": "18:00",
-      "end": "2026-12-16T20:45",
-      "location": "",
-      "category": "Bio",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-11-avengers-doomsday",
-      "source": "https://bollnas.se/evenemang"
-    },
     {
       "title": "Allmänhetens åkning Sävstaås IP",
       "start": "2026-12-17T11:00",
@@ -194,6 +181,19 @@
       "free": false,
       "family": false,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-10-14-innebandy-div.2-damer",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Ljusmanifestation på Brotorget",
+      "start": "2026-12-19T13:00",
+      "date": "2026-12-19",
+      "time": "13:00",
+      "end": "2026-12-19T14:00",
+      "location": "",
+      "category": "Övrigt",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-17-ljusmanifestation-pa-brotorget",
       "source": "https://bollnas.se/evenemang"
     },
     {
