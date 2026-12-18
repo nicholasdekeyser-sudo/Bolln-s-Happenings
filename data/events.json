@@ -1,58 +1,6 @@
 {
-  "updated": "2026-12-17T12:30:23+01:00",
+  "updated": "2026-12-18T11:59:59+01:00",
   "events": [
-    {
-      "title": "Allmänhetens åkning Sävstaås IP",
-      "start": "2026-12-17T11:00",
-      "date": "2026-12-17",
-      "time": "11:00",
-      "end": "2026-12-17T14:00",
-      "location": "Sävstaås IP",
-      "category": "Sport",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-10-21-allmanhetens-akning-savstaas-ip",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Dino Deluxe på Bollnäs konsthall",
-      "start": "2026-12-17T13:00",
-      "date": "2026-12-17",
-      "time": "13:00",
-      "end": "2026-12-17T16:00",
-      "location": "Bollnäs konsthall",
-      "category": "Kultur",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-18-dino-deluxe-pa-bollnas-konsthall",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Träffpunkt Kulturkvarteret: Tankenötter",
-      "start": "2026-12-17T13:00",
-      "date": "2026-12-17",
-      "time": "13:00",
-      "end": "2026-12-17T14:30",
-      "location": "Kulturkvarteret",
-      "category": "Övrigt",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-09-04-traffpunkt-kulturkvarteret-tankenotter",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Jul på Folkis – Bollnäs folkhögskolas stora julkonsert",
-      "start": "2026-12-17T19:00",
-      "date": "2026-12-17",
-      "time": "19:00",
-      "end": "2026-12-17T20:30",
-      "location": "",
-      "category": "Musik",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-01-jul-pa-folkis---bollnas-folkhogskolas-stora-julkonsert",
-      "source": "https://bollnas.se/evenemang"
-    },
     {
       "title": "Allmänhetens åkning SBB Arena (bandyhallen)",
       "start": "2026-12-18T11:00",
@@ -154,7 +102,7 @@
       "category": "Kultur",
       "free": false,
       "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/dinodeluxepabollnaskonsthall.5.29f51cd61a1ce60e315884a1.html",
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-18-dino-deluxe-pa-bollnas-konsthall",
       "source": "https://bollnas.se/evenemang"
     },
     {
@@ -246,6 +194,58 @@
       "free": false,
       "family": false,
       "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa9cb1.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Tomtesmyg i Koldemoåsen",
+      "start": "2026-12-20T13:00",
+      "date": "2026-12-20",
+      "time": "13:00",
+      "end": "2026-12-20T16:00",
+      "location": "",
+      "category": "Övrigt",
+      "free": true,
+      "family": true,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-18-tomtesmyg-i-koldemoasen",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Hemlig film",
+      "start": "2026-12-20T19:00",
+      "date": "2026-12-20",
+      "time": "19:00",
+      "end": "2026-12-20T21:00",
+      "location": "",
+      "category": "Bio",
+      "free": false,
+      "family": true,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-11-hemlig-film",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Amaryllisutställning 2026 – En bal på slottet",
+      "start": "2026-12-21T10:00",
+      "date": "2026-12-21",
+      "time": "10:00",
+      "end": "2026-12-21T18:00",
+      "location": "",
+      "category": "Kultur",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa9658.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Allmänhetens åkning Sävstaås IP",
+      "start": "2026-12-21T11:00",
+      "date": "2026-12-21",
+      "time": "11:00",
+      "end": "2026-12-21T14:00",
+      "location": "Sävstaås IP",
+      "category": "Sport",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/allmanhetensakningsavstaasip.5.1bfbe0351a24fb8136872d6a.html",
       "source": "https://bollnas.se/evenemang"
     },
     {
