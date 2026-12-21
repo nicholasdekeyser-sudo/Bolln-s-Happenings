@@ -1,45 +1,6 @@
 {
-  "updated": "2026-12-20T11:39:13+01:00",
+  "updated": "2026-12-21T13:45:27+01:00",
   "events": [
-    {
-      "title": "Amaryllisutställning 2026 – En bal på slottet",
-      "start": "2026-12-20T11:00",
-      "date": "2026-12-20",
-      "time": "11:00",
-      "end": "2026-12-20T16:00",
-      "location": "",
-      "category": "Kultur",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa9cb1.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Tomtesmyg i Koldemoåsen",
-      "start": "2026-12-20T13:00",
-      "date": "2026-12-20",
-      "time": "13:00",
-      "end": "2026-12-20T16:00",
-      "location": "",
-      "category": "Övrigt",
-      "free": true,
-      "family": true,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-18-tomtesmyg-i-koldemoasen",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Hemlig film",
-      "start": "2026-12-20T19:00",
-      "date": "2026-12-20",
-      "time": "19:00",
-      "end": "2026-12-20T21:00",
-      "location": "",
-      "category": "Bio",
-      "free": false,
-      "family": true,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-11-hemlig-film",
-      "source": "https://bollnas.se/evenemang"
-    },
     {
       "title": "Amaryllisutställning 2026 – En bal på slottet",
       "start": "2026-12-21T10:00",
@@ -154,7 +115,7 @@
       "category": "Kultur",
       "free": false,
       "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa9c5d.html",
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-10-29-amaryllisutstallning-2026---en-bal-pa-slottet",
       "source": "https://bollnas.se/evenemang"
     },
     {
@@ -259,6 +220,45 @@
       "free": true,
       "family": false,
       "url": "https://bollnas.se/arkiv/nyheter/foretagsevenemang/2026-11-12-hemvandarmingel-26-dec-pa-bollnas-cowork",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Klädbytardag med fest- och nyårstema",
+      "start": "2026-12-26T14:00",
+      "date": "2026-12-26",
+      "time": "14:00",
+      "end": "2026-12-26T15:00",
+      "location": "",
+      "category": "Övrigt",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-15-kladbytardag-med-fest--och-nyarstema",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "The Angry Birds Movie 3",
+      "start": "2026-12-26T15:00",
+      "date": "2026-12-26",
+      "time": "15:00",
+      "end": "2026-12-26T16:38",
+      "location": "",
+      "category": "Bio",
+      "free": false,
+      "family": true,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-11-the-angry-birds-movie-3",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Annandagsbandy",
+      "start": "2026-12-26T17:15",
+      "date": "2026-12-26",
+      "time": "17:15",
+      "end": "2026-12-26T19:15",
+      "location": "",
+      "category": "Bandy",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-08-annandagsbandy",
       "source": "https://bollnas.se/evenemang"
     },
     {
