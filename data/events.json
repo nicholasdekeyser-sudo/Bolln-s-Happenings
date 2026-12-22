@@ -1,32 +1,6 @@
 {
-  "updated": "2026-12-21T13:45:27+01:00",
+  "updated": "2026-12-22T13:29:01+01:00",
   "events": [
-    {
-      "title": "Amaryllisutställning 2026 – En bal på slottet",
-      "start": "2026-12-21T10:00",
-      "date": "2026-12-21",
-      "time": "10:00",
-      "end": "2026-12-21T18:00",
-      "location": "",
-      "category": "Kultur",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa9658.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Allmänhetens åkning Sävstaås IP",
-      "start": "2026-12-21T11:00",
-      "date": "2026-12-21",
-      "time": "11:00",
-      "end": "2026-12-21T14:00",
-      "location": "Sävstaås IP",
-      "category": "Sport",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/allmanhetensakningsavstaasip.5.1bfbe0351a24fb8136872d6a.html",
-      "source": "https://bollnas.se/evenemang"
-    },
     {
       "title": "Allmänhetens åkning SBB Arena (bandyhallen)",
       "start": "2026-12-22T11:00",
@@ -259,6 +233,19 @@
       "free": false,
       "family": false,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-08-annandagsbandy",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Jumanji: Open World",
+      "start": "2026-12-26T19:00",
+      "date": "2026-12-26",
+      "time": "19:00",
+      "end": "2026-12-26T21:01",
+      "location": "",
+      "category": "Bio",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-11-jumanji-open-world",
       "source": "https://bollnas.se/evenemang"
     },
     {
