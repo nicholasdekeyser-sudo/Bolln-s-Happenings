@@ -1,58 +1,6 @@
 {
-  "updated": "2026-12-24T13:12:43+01:00",
+  "updated": "2026-12-26T12:30:23+01:00",
   "events": [
-    {
-      "title": "Allmänhetens åkning SBB Arena (bandyhallen)",
-      "start": "2026-12-25T12:00",
-      "date": "2026-12-25",
-      "time": "12:00",
-      "end": "2026-12-25T15:00",
-      "location": "SBB Arena",
-      "category": "Sport",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/allmanhetensakningsbbarenabandyhallen.5.1bfbe0351a24fb8136831c4d.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "The Angry Birds Movie 3",
-      "start": "2026-12-25T15:00",
-      "date": "2026-12-25",
-      "time": "15:00",
-      "end": "2026-12-25T16:38",
-      "location": "",
-      "category": "Bio",
-      "free": false,
-      "family": true,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/theangrybirdsmovie3.5.1bfbe0351a24fb8136834b81.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Hösten med Göran",
-      "start": "2026-12-25T19:00",
-      "date": "2026-12-25",
-      "time": "19:00",
-      "end": "2026-12-25T20:32",
-      "location": "",
-      "category": "Bio",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/hostenmedgoran.5.5a52a4231a24fcfa02a24f3d.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Juldagen på Barbros",
-      "start": "2026-12-25T22:00",
-      "date": "2026-12-25",
-      "time": "22:00",
-      "end": "2026-12-25T23:59",
-      "location": "",
-      "category": "Övrigt",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-10-juldagen-pa-barbros",
-      "source": "https://bollnas.se/evenemang"
-    },
     {
       "title": "Hinderbana i Arbrå sporthall",
       "start": "2026-12-26T10:00",
@@ -89,7 +37,7 @@
       "category": "Kultur",
       "free": false,
       "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa9c09.html",
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-10-29-amaryllisutstallning-2026---en-bal-pa-slottet",
       "source": "https://bollnas.se/evenemang"
     },
     {
@@ -262,6 +210,32 @@
       "source": "https://bollnas.se/evenemang"
     },
     {
+      "title": "Fotboll i Arbrå sporthall",
+      "start": "2026-12-29T10:00",
+      "date": "2026-12-29",
+      "time": "10:00",
+      "end": "2026-12-29T15:00",
+      "location": "",
+      "category": "Sport",
+      "free": true,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-08-fotboll-i-arbra-sporthall",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Allmänhetens åkning SBB Arena (bandyhallen)",
+      "start": "2026-12-29T11:00",
+      "date": "2026-12-29",
+      "time": "11:00",
+      "end": "2026-12-29T14:00",
+      "location": "SBB Arena",
+      "category": "Sport",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/allmanhetensakningsbbarenabandyhallen.5.1bfbe0351a24fb8136831c71.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
       "title": "Extraöppet Dino Deluxe Bollnäs konsthall",
       "start": "2026-12-29T13:00",
       "date": "2026-12-29",
@@ -272,7 +246,20 @@
       "free": true,
       "family": false,
       "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/extraoppetdinodeluxebollnaskonsthall.5.10e8795f1a24fc9463a58bba.html",
-      "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Dante & miljonerna",
+      "start": "2026-12-29T15:00",
+      "date": "2026-12-29",
+      "time": "15:00",
+      "end": "2026-12-29T16:15",
+      "location": "",
+      "category": "Bio",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-11-dante--miljonerna",
+      "source": "https://bollnas.se/evenemang"
     },
     {
       "title": "Extraöppet Dino Deluxe Bollnäs konsthall",
@@ -299,6 +286,30 @@
       "family": false,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-02-bollnas-blas-nyarskonsert",
       "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
+    },
+    {
+      "title": "Extraöppet Dino Deluxe Bollnäs konsthall",
+      "start": "2027-01-07T13:00",
+      "date": "2027-01-07",
+      "time": "13:00",
+      "end": "2027-01-07T16:00",
+      "location": "Bollnäs konsthall",
+      "category": "Kultur",
+      "free": true,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/extraoppetdinodeluxebollnaskonsthall.5.10e8795f1a24fc9463a58bd2.html",
+      "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
+    },
+    {
+      "title": "Hockey: Bollnäs IS – Orsa IK",
+      "start": "2027-01-08T19:00",
+      "date": "2027-01-08",
+      "time": "19:00",
+      "end": "",
+      "location": "Bollnäs Ishall",
+      "category": "Hockey",
+      "url": "https://www.bollnashockey.se/bollnasis-a-lag/matcher",
+      "source": "https://www.bollnashockey.se/bollnasis-a-lag/matcher"
     }
   ]
 }
