@@ -1,97 +1,6 @@
 {
-  "updated": "2026-12-27T12:39:04+01:00",
+  "updated": "2026-12-29T14:23:04+01:00",
   "events": [
-    {
-      "title": "Allmänhetens åkning SBB Arena (bandyhallen)",
-      "start": "2026-12-27T10:00",
-      "date": "2026-12-27",
-      "time": "10:00",
-      "end": "2026-12-27T13:00",
-      "location": "SBB Arena",
-      "category": "Sport",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/allmanhetensakningsbbarenabandyhallen.5.1bfbe0351a24fb8136831c59.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Jönssonligan & Wall Enberg",
-      "start": "2026-12-27T15:00",
-      "date": "2026-12-27",
-      "time": "15:00",
-      "end": "2026-12-27T16:32",
-      "location": "",
-      "category": "Bio",
-      "free": false,
-      "family": true,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-20-jonssonligan--wall-enberg",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Hösten med Göran",
-      "start": "2026-12-27T19:00",
-      "date": "2026-12-27",
-      "time": "19:00",
-      "end": "2026-12-27T20:32",
-      "location": "",
-      "category": "Bio",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/hostenmedgoran.5.5a52a4231a24fcfa02a24f49.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Amaryllisutställning 2026 – En bal på slottet",
-      "start": "2026-12-28T10:00",
-      "date": "2026-12-28",
-      "time": "10:00",
-      "end": "2026-12-28T18:00",
-      "location": "",
-      "category": "Kultur",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa96ce.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Allmänhetens åkning SBB Arena (bandyhallen)",
-      "start": "2026-12-28T11:00",
-      "date": "2026-12-28",
-      "time": "11:00",
-      "end": "2026-12-28T14:00",
-      "location": "SBB Arena",
-      "category": "Sport",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/allmanhetensakningsbbarenabandyhallen.5.1bfbe0351a24fb8136831c65.html",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Pingis i Arbrå sporthall",
-      "start": "2026-12-28T12:00",
-      "date": "2026-12-28",
-      "time": "12:00",
-      "end": "2026-12-28T16:00",
-      "location": "",
-      "category": "Övrigt",
-      "free": true,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-08-pingis-i-arbra-sporthall",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Barnens Julvärld med Nassim Al Fakir",
-      "start": "2026-12-28T14:00",
-      "date": "2026-12-28",
-      "time": "14:00",
-      "end": "2026-12-28T14:45",
-      "location": "",
-      "category": "Familj",
-      "free": false,
-      "family": true,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-08-25-barnens-julvarld-med-nassim-al-fakir",
-      "source": "https://bollnas.se/evenemang"
-    },
     {
       "title": "Fotboll i Arbrå sporthall",
       "start": "2026-12-29T10:00",
@@ -103,19 +12,6 @@
       "free": true,
       "family": false,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-08-fotboll-i-arbra-sporthall",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Allmänhetens åkning SBB Arena (bandyhallen)",
-      "start": "2026-12-29T11:00",
-      "date": "2026-12-29",
-      "time": "11:00",
-      "end": "2026-12-29T14:00",
-      "location": "SBB Arena",
-      "category": "Sport",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/allmanhetensakningsbbarenabandyhallen.5.1bfbe0351a24fb8136831c71.html",
       "source": "https://bollnas.se/evenemang"
     },
     {
@@ -155,6 +51,19 @@
       "free": false,
       "family": true,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-08-familjegrupptraning-i-arbra-sporthall",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Säg inte att det inte går",
+      "start": "2026-12-29T18:00",
+      "date": "2026-12-29",
+      "time": "18:00",
+      "end": "2026-12-29T19:28",
+      "location": "",
+      "category": "Bio",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-28-sag-inte-att-det-inte-gar",
       "source": "https://bollnas.se/evenemang"
     },
     {
@@ -219,7 +128,7 @@
       "category": "Kultur",
       "free": false,
       "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/amaryllisutstallning2026enbalpaslottet.5.b2f02461a162fecb7aa9bfc.html",
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-10-29-amaryllisutstallning-2026---en-bal-pa-slottet",
       "source": "https://bollnas.se/evenemang"
     },
     {
@@ -246,7 +155,85 @@
       "free": false,
       "family": false,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-02-bollnas-blas-nyarskonsert",
-      "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Bandykul i SBB- Arena",
+      "start": "2027-01-02T09:30",
+      "date": "2027-01-02",
+      "time": "09:30",
+      "end": "2027-01-02T10:30",
+      "location": "",
+      "category": "Bandy",
+      "free": false,
+      "family": true,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/bandykulisbbarena.5.dedd4261a115a113768cdbd.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Hinderbana i Arbrå sporthall",
+      "start": "2027-01-02T10:00",
+      "date": "2027-01-02",
+      "time": "10:00",
+      "end": "2027-01-02T14:00",
+      "location": "",
+      "category": "Övrigt",
+      "free": true,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-08-hinderbana-i-arbra-sporthall",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Allmänhetens åkning SBB Arena (bandyhallen)",
+      "start": "2027-01-02T11:00",
+      "date": "2027-01-02",
+      "time": "11:00",
+      "end": "2027-01-02T14:00",
+      "location": "SBB Arena",
+      "category": "Sport",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/allmanhetensakningsbbarenabandyhallen.5.1bfbe0351a24fb8136831c95.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Bandy Bollnäs - Hammarby",
+      "start": "2027-01-02T19:00",
+      "date": "2027-01-02",
+      "time": "19:00",
+      "end": "2027-01-02T21:00",
+      "location": "",
+      "category": "Bandy",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-11-13-bandy-bollnas---hammarby",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Allmänhetens åkning Sävstaås IP",
+      "start": "2027-01-03T13:30",
+      "date": "2027-01-03",
+      "time": "13:30",
+      "end": "2027-01-03T15:30",
+      "location": "Sävstaås IP",
+      "category": "Sport",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/allmanhetensakningsavstaasip.5.1bfbe0351a24fb8136872d82.html",
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Arne Goes to Space",
+      "start": "2027-01-03T15:00",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "end": "2027-01-03T16:42",
+      "location": "",
+      "category": "Bio",
+      "free": false,
+      "family": true,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-28-arne-goes-to-space",
+      "source": "https://bollnas.se/evenemang"
     },
     {
       "title": "Extraöppet Dino Deluxe Bollnäs konsthall",
@@ -296,6 +283,19 @@
       "free": true,
       "family": false,
       "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-18-extraoppet-dino-deluxe-bollnas-konsthall",
+      "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
+    },
+    {
+      "title": "Plundra bokjulgranen",
+      "start": "2027-01-09T12:00",
+      "date": "2027-01-09",
+      "time": "12:00",
+      "end": "2027-01-09T14:00",
+      "location": "",
+      "category": "Övrigt",
+      "free": false,
+      "family": true,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-28-plundra-bokjulgranen",
       "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
     }
   ]
