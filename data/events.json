@@ -1,32 +1,6 @@
 {
-  "updated": "2026-12-31T13:55:22+01:00",
+  "updated": "2027-01-01T14:28:14+01:00",
   "events": [
-    {
-      "title": "Amaryllisutställning 2026 – En bal på slottet",
-      "start": "2026-12-31T10:00",
-      "date": "2026-12-31",
-      "time": "10:00",
-      "end": "2026-12-31T15:00",
-      "location": "",
-      "category": "Kultur",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-10-29-amaryllisutstallning-2026---en-bal-pa-slottet",
-      "source": "https://bollnas.se/evenemang"
-    },
-    {
-      "title": "Allmänhetens åkning SBB Arena (bandyhallen)",
-      "start": "2026-12-31T11:00",
-      "date": "2026-12-31",
-      "time": "11:00",
-      "end": "2026-12-31T14:00",
-      "location": "SBB Arena",
-      "category": "Sport",
-      "free": false,
-      "family": false,
-      "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/allmanhetensakningsbbarenabandyhallen.5.1bfbe0351a24fb8136831c89.html",
-      "source": "https://bollnas.se/evenemang"
-    },
     {
       "title": "Bollnäs Blås Nyårskonsert",
       "start": "2027-01-01T16:00",
@@ -259,7 +233,20 @@
       "free": true,
       "family": false,
       "url": "https://bollnas.se/turism/upplevbollnas/evenemang/evenemang/extraoppetdinodeluxebollnaskonsthall.5.10e8795f1a24fc9463a58bd2.html",
-      "source": "https://bollnas.se/uppleva-och-gora/kultur/kulturkvarteret-bollnas/evenemang-i-kulturkvarteret"
+      "source": "https://bollnas.se/evenemang"
+    },
+    {
+      "title": "Allmänhetens åkning SBB Arena (bandyhallen)",
+      "start": "2027-01-08T11:00",
+      "date": "2027-01-08",
+      "time": "11:00",
+      "end": "2027-01-08T14:30",
+      "location": "SBB Arena",
+      "category": "Sport",
+      "free": false,
+      "family": false,
+      "url": "https://bollnas.se/turism/upplev-bollnas/evenemang/evenemang/2026-12-10-allmanhetens-akning-sbb-arena-bandyhallen",
+      "source": "https://bollnas.se/evenemang"
     },
     {
       "title": "Hockey: Bollnäs IS – Orsa IK",
